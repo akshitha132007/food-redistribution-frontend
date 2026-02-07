@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | Food Redistribution</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <h2>Login</h2>
+
+   <form onsubmit="redirectUser(event)">
+  <input type="email" placeholder="Email" required>
+
+  <input type="password" placeholder="Password" required>
+
+  <select id="role" required>
+    <option value="">Select Role</option>
+    <option value="donor">Donor</option>
+    <option value="receiver">Receiver</option>
+    <option value="animal">Animal Feed Unit</option>
+    <option value="biogas">Biogas / Fertilizer Unit</option>
+  </select>
+
+  <button type="submit">Login</button>
+</form>
+
+<script src="js/script.js"></script>

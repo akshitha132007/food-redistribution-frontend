@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4fff4;
+  text-align: center;
+  padding-top: 50px;
+}
+
+h1 {
+  color: #2e7d32;
+}
+
+p {
+  color: #555;
+}
+
+.login-container {
+  background: white;
+  width: 320px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+}
+
+.login-container input,
+.login-container select,
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.login-container button {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background-color: #1b5e20;
+}
+
+.dashboard button {
+  display: block;
+  width: 250px;
+  margin: 15px auto;
+  padding: 12px;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.dashboard button:hover {
+  background-color: #1b5e20;
+}
