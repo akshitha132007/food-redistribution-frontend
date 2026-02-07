@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Food Donation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="donation-container">
+    <h2>Add Food Donation</h2>
+
+    <form>
+      <input type="text" placeholder="Food Name" required>
+
+      <select required>
+        <option value="">Food Type</option>
+        <option>Cooked Food</option>
+        <option>Raw Food</option>
+        <option>Vegetable / Fruit Waste</option>
+      </select>
+
+      <input type="number" placeholder="Quantity (kg / plates)" required>
+
+      <input type="datetime-local" required>
+
+      <textarea placeholder="Additional Notes (optional)"></textarea>
+
+      <button type="submit">Submit Donation</button>
+    </form>
+  </div>
+
+</body>
+</html>
